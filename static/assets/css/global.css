@@ -664,18 +664,7 @@ body {
     background-size: 120px;
 }
 
-@font-face {
-    font-family: 'Gordita';
-    src: url('../fonts/Gordita-Medium.eot');
-    src: url('../fonts/Gordita-Medium.eot?#iefix') format('embedded-opentype'),
-        url('../fonts/Gordita-Medium.woff2') format('woff2'),
-        url('../fonts/Gordita-Medium.woff') format('woff'),
-        url('../fonts/Gordita-Medium.ttf') format('truetype'),
-        url('../fonts/Gordita-Medium.svg#Gordita-Medium') format('svg');
-    font-weight: 500;
-    font-style: normal;
-    font-display: swap;
-}
+/* Gordita font unavailable: use system font fallback */
 
 i{
     font-style: normal;
@@ -1564,10 +1553,9 @@ img{
 }
 
 .sec-title-two_title span{
-	position: relative;
-	padding:8px 25px 8px 15px;
-	background:url(../images/background/title-bg.png) no-repeat;
-	background-size: contain;
+        position: relative;
+        padding:8px 25px 8px 15px;
+        background: transparent;
 }
 
 .sec-title-two_heading{

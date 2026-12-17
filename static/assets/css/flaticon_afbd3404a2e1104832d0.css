@@ -1,20 +1,14 @@
 
 @font-face {
   font-family: "flaticon_afbd3404a2e1104832d0";
-  src: url("../fonts/flaticon_afbd3404a2e1104832d0.eot");
-  src: url("../fonts/flaticon_afbd3404a2e1104832d0.eot?#iefix") format("embedded-opentype"),
-       url("../fonts/flaticon_afbd3404a2e1104832d0.woff") format("woff"),
-       url("../fonts/flaticon_afbd3404a2e1104832d0.ttf") format("truetype"),
-       url("../fonts/flaticon_afbd3404a2e1104832d0.svg#Flaticon") format("svg");
-  font-weight: normal;
-  font-style: normal;
+  src: url("../fonts/flaticon_afbd3404a2e1104832d0.woff") format("woff");
 }
 
 @media screen and (-webkit-min-device-pixel-ratio:0) {
   @font-face {
-    font-family: "flaticon_afbd3404a2e1104832d0";
-    src: url("../fonts/flaticon_afbd3404a2e1104832d0.svg#Flaticon") format("svg");
-  }
+  font-family: "flaticon_afbd3404a2e1104832d0";
+  src: url("../fonts/flaticon_afbd3404a2e1104832d0.woff") format("woff");
+}
 }
 
 .flaticon-up-right-arrow:before {

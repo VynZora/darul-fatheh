@@ -923,7 +923,7 @@
 	right: -12px;
 	height: 430px;
 	z-index: -1;
-	background: url(../images/background/students-one_pattern.png) no-repeat;
+	background: transparent;
 	background-size: cover;
 }
 
@@ -8641,7 +8641,7 @@
 	margin-top: 0px;
 	padding: 25px 15px;
 	border-radius:92px 92px 92px 0px;
-	background: url(../images/background/scholar-two_bg.jpg);
+	background: var(--black-color);
 	background-size:cover;
 }
 
@@ -9094,7 +9094,7 @@
 	-o-transition:all 900ms ease;
 	transition: 1.3s cubic-bezier(0.5, 0.5, 0, 1);
     clip-path: polygon(0% 0%, 0% 0%, 0% 100%, 0% 100%);
-	background:url(../images/main-slider/title-bg.png) no-repeat;
+	background: transparent;
 }
 
 .slider-five .swiper-slide-active .slider-five_title{
@@ -9919,7 +9919,7 @@
 	right:0px;
 	height:171px;
 	z-index:1;
-	background: url(../images/background/gumbad.png) no-repeat;
+	background: transparent;
 	background-size: cover;
     background-position: center center;
 }
@@ -10428,7 +10428,7 @@
 	right:0px;
 	height:170px;
 	z-index:1;
-	background: url(../images/background/scholar-pattern.png) no-repeat;
+	background: transparent;
 	background-size: cover;
     background-position: center top;
 }
@@ -10563,7 +10563,7 @@
 	right:0px;
 	height:162px;
 	z-index:1;
-	background: url(../images/background/news-block_five-pattern.png) no-repeat;
+	background: transparent;
 	background-size: cover;
     background-position: center top;
 }
@@ -11631,7 +11631,7 @@
 	text-align: center;
 	margin-top: -3px;
 	padding: 25px 15px 50px;
-	background: url(../images/background/team-two_bg.png);
+	background: var(--white-color);
 	background-size:cover;
 }
 
@@ -11837,11 +11837,11 @@
 }
 
 .home-six_dark .news-block_five-image:after{
-	background:url(../images/background/news-block_five-pattern-dark.png) no-repeat;
+	background: transparent;
 }
 
 .home-six_dark .offer-block_two-image:before{
-	background:url(../images/background/gumbad-1.png) no-repeat;
+	background: transparent;
 }
 
 .home-six_dark .experiance-one.style-two:before{

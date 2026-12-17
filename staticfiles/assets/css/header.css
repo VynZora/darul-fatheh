@@ -443,7 +443,7 @@
     display:inline-block;
     transform:rotate(45deg);
     transition:all 500ms ease;
-    background:url(../images/icons/right-arrow.png) no-repeat;
+    background:url(../images/right-arrow.png) no-repeat;
 }
 
 /* CHANGED: Submenu text hover color to Deep Red */
@@ -557,7 +557,7 @@
     display:inline-block;
     transform:rotate(45deg);
     transition:all 500ms ease;
-    background:url(../images/icons/right-arrow.png) no-repeat;
+    background:url(../images/right-arrow.png) no-repeat;
 }
 
 .main-header .main-menu .navigation > li > ul > li > ul > li > a:hover::before{
@@ -643,13 +643,7 @@
 }
 
 .main-header.header-style-two .header-upper .logo-box::before{
-    position: absolute;
-    content: '';
-    left: 12px;
-    top: 8px;
-    width: 148px;
-    height: 99px;
-    background: url(../images/icons/logo-flag.png) no-repeat;
+    content: none;
 }
 
 .main-header.header-style-two .header-upper .outer-box{
@@ -828,13 +822,7 @@
 }
 
 .main-header.header-style-six .header-upper .logo-box:before{
-    position:absolute;
-    content:'';
-    left:0px;
-    top:0px;
-    width:233px;
-    height:72px;
-    background:url(../images/background/logo-bg.png) no-repeat;
+    content:none;
 }
 
 .header-style-six .header_button-box .theme-btn{
